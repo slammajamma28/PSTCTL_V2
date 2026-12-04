@@ -1,8 +1,8 @@
 /* Custom Trophy Lists Array */
 var lists = [{
     listName: "PST Custom Trophy List 1.0",
-    banner: "https://img.playstationtrophies.org/images/site/_logo_white_ps.png",
-    award: "https://img.playstationtrophies.org/images/news/plat_award64.png",
+    banner: "img/pst-custom-trophy-list-1-0/banner.png",
+    award: "img/pst-custom-trophy-list-1-0/award.png",
     trophies: [/*{
      game: "PST Custom Trophy List 1.0",
      name: "I am a platinum god!!",
@@ -286,8 +286,8 @@ var lists = [{
     }]
 },{
     listName: "PST Custom Trophy List 2.0",
-    banner: "https://i.imgur.com/9pI9NN4.png",
-    award: "https://img.playstationtrophies.org/images/news/plat_award64.png",
+    banner: "img/pst-custom-trophy-list-2-0/banner.png",
+    award: "img/pst-custom-trophy-list-2-0/award.png",
     trophies: [{
         game: "Assassin's Creed III",
         name: "Original Gamer",
@@ -561,8 +561,8 @@ var lists = [{
     }]
 },{
     listName: "PST Custom Trophy List 3.0",
-    banner: "https://i.imgur.com/dtghVuJ.png",
-    award: "https://i.imgur.com/HrxMkzZ.png",
+    banner: "img/pst-custom-trophy-list-3-0/banner.png",
+    award: "img/pst-custom-trophy-list-3-0/award.png",
     trophies: [{
         game: "A Hat in Time",
         name: "No Time to Explain",
@@ -826,8 +826,8 @@ var lists = [{
     }]
 },{
     listName: "Build a Custom List v1.0",
-    banner: "https://i.imgur.com/MI1YvoZ.jpg",
-    award: "https://i.imgur.com/XL9scS3.jpg",
+    banner: "img/build-a-custom-list-v1-0/banner.jpg",
+    award: "img/build-a-custom-list-v1-0/award.jpg",
     trophies: [{
         game: "Assassin's Creed Syndicate",
         name: "Cerevisaphile",
@@ -951,8 +951,8 @@ var lists = [{
     }]
 },{
     listName: "Build a Custom List v2.0",
-    banner: "https://i.imgur.com/BW1LLzP.png",
-    award: "https://i.imgur.com/RQW4613.png",
+    banner: "img/build-a-custom-list-v2-0/banner.png",
+    award: "img/build-a-custom-list-v2-0/award.png",
     trophies: [{
         game: "Abzu",
         name: "Breach",
@@ -1086,8 +1086,8 @@ var lists = [{
     }]
 },{
     listName: "Build a Custom List v3.0",
-    banner: "https://i.imgur.com/pcldyMg.png",
-    award: "https://i.imgur.com/MZNBF7J.png",
+    banner: "img/build-a-custom-list-v3-0/banner.png",
+    award: "img/build-a-custom-list-v3-0/award.png",
     trophies: [{
         game: "A Way Out",
         name: "In Sync",
@@ -1346,8 +1346,8 @@ var lists = [{
     }]
 },{
     listName: "PST Plustom List",
-    banner: "https://i.imgur.com/5LpUuLe.png",
-    award: "https://i.imgur.com/84iwSER.png",
+    banner: "img/pst-plustom-list/banner.png",
+    award: "img/pst-plustom-list/award.png",
     trophies: [{
         game: "Amnesia Collection",
         name: "Altruist",
@@ -1501,8 +1501,8 @@ var lists = [{
     }]
 },{
     listName: "Best of PSVR Custom List",
-    banner: "https://i.imgur.com/XSE2ghh.png",
-    award: "https://www.playstationtrophies.org/forum/uploads/monthly_2022_01/PSVRCustomList.png.64c79588b65c1a33497df1bdefd3e124.png",
+    banner: "img/psvr-custom-list/banner.png",
+    award: "img/psvr-custom-list/award.png",
     trophies: [{
         game: "Accounting+",
         name: "TROPHY FM",
@@ -1706,8 +1706,8 @@ var lists = [{
     }]
 },{
     listName: "Best of 2024 Custom List",
-    banner: "https://i.imgur.com/Ajs1BQN.jpeg",
-    award: "https://www.playstationtrophies.org/forum/uploads/monthly_2025_05/BestOf2024CL.jpeg.03d62b3da4bb94ad60853f971a5edafe.jpeg",
+    banner: "img/best-of-2024-custom-list/banner.png",
+    award: "img/best-of-2024-custom-list/award.png",
     trophies: [{
         game: "A Little to the Left",
         name: "Fun for Humans Too",
@@ -1886,8 +1886,8 @@ var lists = [{
     }]
 },{
     listName: "Aeirou's Virtual Murder Club",
-    banner: "https://i.imgur.com/eZJLWU1.png",
-    award: "https://i.imgur.com/G0DzSFM.jpg",
+    banner: "img/aeirou-s-virtual-murder-club/banner.png",
+    award: "img/aeirou-s-virtual-murder-club/award.jpg",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Doctor",
@@ -2071,8 +2071,8 @@ var lists = [{
     }]
 },{
     listName: "AlphaCookie's Strictly Business List of Cost Effective Titles",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_alpha.png",
-    award: "https://i.imgur.com/Fn3Qg9z.png",
+    banner: "img/alphacookie-s-strictly-business-list-of-cost-effective-titles/banner.png",
+    award: "img/alphacookie-s-strictly-business-list-of-cost-effective-titles/award.png",
     trophies: [{
         game: "Battlefield: Hardline",
         name: "You Tazed Him, Bro!",
@@ -2251,8 +2251,8 @@ var lists = [{
     }]
 },{
     listName: "Apple's Alternatives",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_apple.png",
-    award: "https://i.imgur.com/UVu7Pf9.jpg",
+    banner: "img/apple-s-alternatives/banner.png",
+    award: "img/apple-s-alternatives/award.jpg",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "Triple 7s!",
@@ -2436,8 +2436,8 @@ var lists = [{
     }]
 },{
     listName: "Ash's The Good, The Bad and The Odd",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_ash.png",
-    award: "https://i.imgur.com/uNTjBnT.png",
+    banner: "img/ash-s-the-good-the-bad-and-the-odd/banner.png",
+    award: "img/ash-s-the-good-the-bad-and-the-odd/award.png",
     trophies: [{
         game: "BioShock 2",
         name: "9-Irony",
@@ -2631,8 +2631,8 @@ var lists = [{
     }]
 },{
     listName: "Bounty V's I Game 4GOD List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_bounty.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_bounty64.png",
+    banner: "img/bounty-v-s-i-game-4god-list/banner.png",
+    award: "img/bounty-v-s-i-game-4god-list/award.png",
     trophies: [{
         game: "Ace Combat: Assault Horizon",
         name: "Fearsome Guardian",
@@ -2811,8 +2811,8 @@ var lists = [{
     }]
 },{
     listName: "Bread's ''Y U No Play These Gamez?!''",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_bread.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_breadskin64.png",
+    banner: "img/bread-s-y-u-no-play-these-gamez/banner.png",
+    award: "img/bread-s-y-u-no-play-these-gamez/award.png",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "That's a Big Fat Sword!",
@@ -2996,8 +2996,8 @@ var lists = [{
     }]
 },{
     listName: "Bread's PLZ PLAY THESE GAMES INSTEAD KTHX",
-    banner: "https://i.imgur.com/gbTMqyT.png",
-    award: "https://i.imgur.com/N8DJJPl.png",
+    banner: "img/bread-s-plz-play-these-games-instead-kthx/banner.png",
+    award: "img/bread-s-plz-play-these-games-instead-kthx/award.png",
     trophies: [{
         game: "A Hat in Time",
         name: "Pillow Fort",
@@ -3151,8 +3151,8 @@ var lists = [{
     }]
 },{
     listName: "Breaking Warbear's Representing the ABQ",
-    banner: "https://i.imgur.com/2w2GzGK.jpg",
-    award: "https://i.imgur.com/BiR5YVs.jpg",
+    banner: "img/breaking-warbear-s-representing-the-abq/banner.jpg",
+    award: "img/breaking-warbear-s-representing-the-abq/award.jpg",
     trophies: [{
         game: "BioShock Infinite",
         name: "Bolt From the Blue",
@@ -3331,8 +3331,8 @@ var lists = [{
     }]
 },{
     listName: "Chrisheadshot's Aim Hacks Club",
-    banner: "https://i.imgur.com/nAYG4Nn.png",
-    award: "https://i.imgur.com/HYsVMI3.png",
+    banner: "img/chrisheadshot-s-aim-hacks-club/banner.png",
+    award: "img/chrisheadshot-s-aim-hacks-club/award.png",
     trophies: [{
         game: "Assassin's Creed: Freedom Cry",
         name: "Firepower",
@@ -3511,8 +3511,8 @@ var lists = [{
     }]
 },{
     listName: "DaFaztFingaz' Faztezt Fingaz",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_dff.png",
-    award: "https://i.imgur.com/qnXu75M.png",
+    banner: "img/dafaztfingaz-faztezt-fingaz/banner.png",
+    award: "img/dafaztfingaz-faztezt-fingaz/award.png",
     trophies: [{
         game: "Borderlands",
         name: "Speedy McSpeederton",
@@ -3666,8 +3666,8 @@ var lists = [{
     }]
 },{
     listName: "DarkDante's Devilish Docket",
-    banner: "https://i.imgur.com/HnhVf1s.png",
-    award: "https://i.imgur.com/RDrRLhp.png",
+    banner: "img/darkdante-s-devilish-docket/banner.png",
+    award: "img/darkdante-s-devilish-docket/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Perfect Harmony",
@@ -3846,8 +3846,8 @@ var lists = [{
     }]
 },{
     listName: "Deceiver's Games That Just Hit Different",
-    banner: "https://i.imgur.com/WfwbkNh.png",
-    award: "https://www.playstationtrophies.org/forum/uploads/monthly_2022_11/DesuCL.png.38fe6889ee1d5efdb2d4cbeeaffa90cd.png",
+    banner: "img/deceiver-s-games-that-just-hit-different/banner.png",
+    award: "img/deceiver-s-games-that-just-hit-different/award.webp",
     trophies: [{
         game: "Atelier Sophie: The Alchemist of the Mysterious Book",
         name: "Platcha with Delight",
@@ -4001,8 +4001,8 @@ var lists = [{
     }]
 },{
     listName: "Doctor Bink's Trophy Laboratory",
-    banner: "https://i.imgur.com/U8OHKla.png",
-    award: "https://i.imgur.com/en7lL9S.jpg",
+    banner: "img/doctor-bink-s-trophy-laboratory/banner.png",
+    award: "img/doctor-bink-s-trophy-laboratory/award.jpg",
     trophies: [{
         game: "Borderlands: The Pre-Sequel",
         name: "Who You Gonna Call?",
@@ -4181,8 +4181,8 @@ var lists = [{
     }]
 },{
     listName: "Easty' Wine, Cheese and Video Games",
-    banner: "https://i.imgur.com/yBblxfX.png",
-    award: "https://i.imgur.com/fiyRBoY.png",
+    banner: "img/easty-wine-cheese-and-video-games/banner.png",
+    award: "img/easty-wine-cheese-and-video-games/award.png",
     trophies: [{
         game: "11-11: Memories Retold",
         name: "Goaaaal",
@@ -4361,8 +4361,8 @@ var lists = [{
     }]
 },{
     listName: "Fletch's ''Valar Morghulis''",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_fletch.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_fletchar64.png",
+    banner: "img/fletch-s-valar-morghulis/banner.png",
+    award: "img/fletch-s-valar-morghulis/award.png",
     trophies: [{
         game: "Assassin's Creed III",
         name: "Jager Bomb",
@@ -4541,8 +4541,8 @@ var lists = [{
     }]
 },{
     listName: "Football's Favourites",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_football.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_football64.png",
+    banner: "img/football-s-favourites/banner.png",
+    award: "img/football-s-favourites/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "High Dive",
@@ -4746,8 +4746,8 @@ var lists = [{
     }]
 },{
     listName: "Fynn's Bite the Bullet! List",
-    banner: "https://i.imgur.com/daODOOs.png",
-    award: "https://i.imgur.com/JuvGOCx.png",
+    banner: "img/fynn-s-bite-the-bullet-list/banner.png",
+    award: "img/fynn-s-bite-the-bullet-list/award.png",
     trophies: [{
         game: "Battlefield: Bad Company 2",
         name: "Guns Guns Guns",
@@ -4901,8 +4901,8 @@ var lists = [{
     }]
 },{
     listName: "Germain's Japanese Gems",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_germain.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_germain64.jpg",
+    banner: "img/germain-s-japanese-gems/banner.png",
+    award: "img/germain-s-japanese-gems/award.jpg",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "And Everyone Lived Happily Ever After!",
@@ -5086,8 +5086,8 @@ var lists = [{
     }]
 },{
     listName: "Ggamer15's Don't Lose Your (Custom Trophy List) Way",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_ggamer.png",
-    award: "https://i.imgur.com/QPvdxK9.png",
+    banner: "img/ggamer15-s-don-t-lose-your-custom-trophy-list-way/banner.png",
+    award: "img/ggamer15-s-don-t-lose-your-custom-trophy-list-way/award.png",
     trophies: [{
         game: "Apotheon",
         name: "Irresistible",
@@ -5276,8 +5276,8 @@ var lists = [{
     }]
 },{
     listName: "Glenn's Comedy Club of Trophies",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_glenn.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_glenn64.jpg",
+    banner: "img/glenn-s-comedy-club-of-trophies/banner.png",
+    award: "img/glenn-s-comedy-club-of-trophies/award.jpg",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Fly Swatter",
@@ -5456,8 +5456,8 @@ var lists = [{
     }]
 },{
     listName: "Gotta Beat The Noid's List",
-    banner: "https://i.imgur.com/tztFrfm.png",
-    award: "https://i.imgur.com/YRCmDDt.png",
+    banner: "img/gotta-beat-the-noid-s-list/banner.png",
+    award: "img/gotta-beat-the-noid-s-list/award.png",
     trophies: [{
         game: "Another World",
         name: "The End",
@@ -5641,8 +5641,8 @@ var lists = [{
     }]
 },{
     listName: "Harry's ''Bestest of Friends''",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_harry.png",
-    award: "https://i.imgur.com/4E4mP4k.png",
+    banner: "img/harry-s-bestest-of-friends/banner.png",
+    award: "img/harry-s-bestest-of-friends/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "An Old Friend Returns",
@@ -5831,8 +5831,8 @@ var lists = [{
     }]
 },{
     listName: "Irvine's Idyllic Inventory of Trophies",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_irvine.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_irvine64.png",
+    banner: "img/irvine-s-idyllic-inventory-of-trophies/banner.png",
+    award: "img/irvine-s-idyllic-inventory-of-trophies/award.png",
     trophies: [{
         game: "Ape Escape 2",
         name: "Hat-trick",
@@ -6041,8 +6041,8 @@ var lists = [{
     }]
 },{
 	listName: "ixii's WobblyWolf Tribute List",
-    banner: "https://i.imgur.com/RdLzVSz.png",
-    award: "https://i.imgur.com/TlbvW6T.png",
+    banner: "img/ixii-s-wobblywolf-tribute-list/banner.png",
+    award: "img/ixii-s-wobblywolf-tribute-list/award.png",
     trophies: [{
         game: "A Way Out",
         name: "Break From Reality",
@@ -6196,8 +6196,8 @@ var lists = [{
     }]
 },{
 	listName: "JayPBM's Feeling and Healing",
-    banner: "https://i.imgur.com/b30jptm.png",
-    award: "https://i.imgur.com/mgULRrF.png",
+    banner: "img/jaypbm-s-feeling-and-healing/banner.png",
+    award: "img/jaypbm-s-feeling-and-healing/award.png",
     trophies: [{
         game: "A Hat in Time",
         name: "A Series of Unfortunate Accidents",
@@ -6356,8 +6356,8 @@ var lists = [{
     }]
 },{
     listName: "Kinjall's Travel Journal",
-    banner: "https://i.imgur.com/zfSdLEe.png",
-    award: "https://i.imgur.com/hHYWD1e.png",
+    banner: "img/kinjall-s-travel-journal/banner.png",
+    award: "img/kinjall-s-travel-journal/award.png",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "Have a Nice Night?",
@@ -6536,8 +6536,8 @@ var lists = [{
     }]
 },{
     listName: "Krid's Korrupt Kollection",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_krid.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_krid64.png",
+    banner: "img/krid-s-korrupt-kollection/banner.png",
+    award: "img/krid-s-korrupt-kollection/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Red Light Addict",
@@ -6696,8 +6696,8 @@ var lists = [{
     }]
 },{
     listName: "Lab's ''Did Someone Say Chimichanga?'' List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_lab.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_labartu64.png",
+    banner: "img/lab-s-did-someone-say-chimichanga-list/banner.png",
+    award: "img/lab-s-did-someone-say-chimichanga-list/award.png",
     trophies: [{
         game: "Assassin's Creed IV Black Flag",
         name: "Hungover",
@@ -6881,8 +6881,8 @@ var lists = [{
     }]
 },{
     listName: "Luffybuggy's Challenge Dojo List",
-    banner: "https://i.imgur.com/HhT2iVL.jpg",
-    award: "https://i.imgur.com/PsIMJ2O.jpg",
+    banner: "img/luffybuggy-s-challenge-dojo-list/banner.jpg",
+    award: "img/luffybuggy-s-challenge-dojo-list/award.jpg",
     trophies: [{
         game: "Castlevania: Harmony of Despair",
         name: "Hunter Legend",
@@ -7036,8 +7036,8 @@ var lists = [{
     }]
 },{
     listName: "Luffybuggy's Retry Button Custom List",
-    banner: "https://i.imgur.com/MjoUuuU.jpg",
-    award: "https://i.imgur.com/cDzyFAg.jpg",
+    banner: "img/luffybuggy-s-retry-button-custom-list/banner.jpg",
+    award: "img/luffybuggy-s-retry-button-custom-list/award.jpg",
     trophies: [{
         game: "10 Second Ninja X",
         name: "Yay - I'm a llama again!",
@@ -7216,8 +7216,8 @@ var lists = [{
     }]
 },{
     listName: "Mendel's Bad Guy Club",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_mendel.png",
-    award: "https://img.playstationtrophies.org/images/news/badguys64.png",
+    banner: "img/mendel-s-bad-guy-club/banner.png",
+    award: "img/mendel-s-bad-guy-club/award.png",
     trophies: [{
         game: "Assassin's Creed: Revelations",
         name: "Bully",
@@ -7396,8 +7396,8 @@ var lists = [{
     }]
 },{
     listName: "Moosh's Trophy Train Wreck",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_moosh.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_moosh64.png",
+    banner: "img/moosh-s-trophy-train-wreck/banner.png",
+    award: "img/moosh-s-trophy-train-wreck/award.png",
     trophies: [{
         game: "Assassin's Creed IV Black Flag",
         name: "Siren Song",
@@ -7576,8 +7576,8 @@ var lists = [{
     }]
 },{
     listName: "Mulli's Honey Badger Don't Care About Your Trophies",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_mulli.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_mulli64.png",
+    banner: "img/mulli-s-honey-badger-don-t-care-about-your-trophies/banner.png",
+    award: "img/mulli-s-honey-badger-don-t-care-about-your-trophies/award.png",
     trophies: [{
         game: "Alien: Isolation",
         name: "100 Times Too Many",
@@ -7731,8 +7731,8 @@ var lists = [{
     }]
 },{
     listName: "Number's Collectors Club",
-    banner: "https://i.imgur.com/JzY5mrc.png",
-    award: "https://i.imgur.com/MBlf6Qd.png",
+    banner: "img/number-s-collectors-club/banner.png",
+    award: "img/number-s-collectors-club/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "In Memory of Petruccio",
@@ -7911,8 +7911,8 @@ var lists = [{
     }]
 },{
     listName: "Olsen's Bullet Hell",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_olsen.png",
-    award: "https://img.playstationtrophies.org/images/news/bullethell64.png",
+    banner: "img/olsen-s-bullet-hell/banner.png",
+    award: "img/olsen-s-bullet-hell/award.png",
     trophies: [{
         game: "Alpha Protocol",
         name: "One With The Shadows (a)",
@@ -8091,8 +8091,8 @@ var lists = [{
     }]
 },{
     listName: "Olsen's Dick Move",
-    banner: "https://i.imgur.com/Iu5gkG9.png",
-    award: "https://i.imgur.com/H6Xk8YB.png",
+    banner: "img/olsen-s-dick-move/banner.png",
+    award: "img/olsen-s-dick-move/award.png",
     trophies: [{
         game: "Alpha Protocol",
         name: "Antisocial",
@@ -8271,8 +8271,8 @@ var lists = [{
     }]
 },{
     listName: "Orthmann's Life is Study",
-    banner: "https://i.imgur.com/RvA2tGx.png",
-    award: "https://i.imgur.com/HV7uiq9.jpg",
+    banner: "img/orthmann-s-life-is-study/banner.png",
+    award: "img/orthmann-s-life-is-study/award.jpg",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Art Connoisseur",
@@ -8426,8 +8426,8 @@ var lists = [{
     }]
 },{
     listName: "Pain's Disturbingly Sweet Demise",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_pod.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_pod64.png",
+    banner: "img/pain-s-disturbingly-sweet-demise/banner.png",
+    award: "img/pain-s-disturbingly-sweet-demise/award.png",
     trophies: [{
         game: "Alpha Protocol",
         name: "Judge, Jury, and Executioner",
@@ -8606,8 +8606,8 @@ var lists = [{
     }]
 },{
     listName: "pennysticks' Pandemic Preparedness Primer",
-    banner: "https://i.imgur.com/0XLKOCS.png",
-    award: "https://i.imgur.com/uioL5QG.png",
+    banner: "img/pennysticks-pandemic-preparedness-primer/banner.png",
+    award: "img/pennysticks-pandemic-preparedness-primer/award.png",
     trophies: [{
         game: "Alien: Isolation",
         name: "One Shot",
@@ -8761,8 +8761,8 @@ var lists = [{
     }]
 },{
     listName: "Phantom's ''Odds and Sods'' List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_phantom.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_dp64.png",
+    banner: "img/phantom-s-odds-and-sods-list/banner.png",
+    award: "img/phantom-s-odds-and-sods-list/award.png",
     trophies: [{
         game: "Army of Two: The Devil's Cartel",
         name: "Army Of TWO",
@@ -8916,8 +8916,8 @@ var lists = [{
     }]
 },{
     listName: "Proz's Introductory Guide to Some Things Kiwi",
-    banner: "https://i.imgur.com/8xjCzvI.png",
-    award: "https://i.imgur.com/e1rVyba.png",
+    banner: "img/proz-s-introductory-guide-to-some-things-kiwi/banner.png",
+    award: "img/proz-s-introductory-guide-to-some-things-kiwi/award.png",
     trophies: [{
         game: "Batman: Arkham City",
         name: "How's It Hanging?",
@@ -9071,8 +9071,8 @@ var lists = [{
     }]
 },{
     listName: "Reys' ''I'm Mr. Meeseeks'' List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_reys.png",
-    award: "https://i.imgur.com/F8z7PEU.png",
+    banner: "img/reys-i-m-mr-meeseeks-list/banner.png",
+    award: "img/reys-i-m-mr-meeseeks-list/award.png",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "Have a Nice Night?",
@@ -9231,8 +9231,8 @@ var lists = [{
     }]
 },{
     listName: "Robinworldwide's Out of this World Custom Trophy List",
-    banner: "https://i.imgur.com/V88yJM6.png",
-    award: "https://i.imgur.com/r5FcYsI.gif",
+    banner: "img/robinworldwide-s-out-of-this-world-custom-trophy-list/banner.png",
+    award: "img/robinworldwide-s-out-of-this-world-custom-trophy-list/award.gif",
     trophies: [{
         game: "A Hat in Time",
         name: "Let there be light (a)",
@@ -9386,8 +9386,8 @@ var lists = [{
     }]
 },{
     listName: "Ryukori's Road to Success",
-    banner: "https://i.imgur.com/G1RJeWM.png",
-    award: "https://i.imgur.com/e8aGVyj.png",
+    banner: "img/ryukori-s-road-to-success/banner.png",
+    award: "img/ryukori-s-road-to-success/award.png",
     trophies: [{
         game: "Bully",
         name: "Boy Genius",
@@ -9546,8 +9546,8 @@ var lists = [{
     }]
 },{
     listName: "Sav's: For the Love of Platinum",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_sav.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_sav64.png",
+    banner: "img/sav-s-for-the-love-of-platinum/banner.png",
+    award: "img/sav-s-for-the-love-of-platinum/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Show your Colors",
@@ -9731,8 +9731,8 @@ var lists = [{
     }]
 },{
     listName: "Sellers' Crash When List",
-    banner: "https://i.imgur.com/vSkjolS.gif",
-    award: "https://i.imgur.com/4CFtVDV.png",
+    banner: "img/sellers-crash-when-list/banner.gif",
+    award: "img/sellers-crash-when-list/award.png",
     trophies: [{
         game: "Aragami",
         name: "Up and Down",
@@ -9911,8 +9911,8 @@ var lists = [{
     }]
 },{
     listName: "Sellers' Sneaky Souls Collection",
-    banner: "https://i.imgur.com/RScmi7U.png",
-    award: "https://i.imgur.com/Y6ZOxb2.jpg",
+    banner: "img/sellers-sneaky-souls-collection/banner.png",
+    award: "img/sellers-sneaky-souls-collection/award.jpg",
     trophies: [{
         game: "Aragami",
         name: "Gravity Rush",
@@ -10096,8 +10096,8 @@ var lists = [{
     }]
 },{
     listName: "Shadow's ''Box of Variety''",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_shadow.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_shadow64.png",
+    banner: "img/shadow-s-box-of-variety/banner.png",
+    award: "img/shadow-s-box-of-variety/award.png",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "Flawless Hero!",
@@ -10286,8 +10286,8 @@ var lists = [{
     }]
 },{
     listName: "Slamma's Super Sexy and Sensually Seductive Selection",
-    banner: "https://i.imgur.com/ahw8CJQ.jpg",
-    award: "https://i.imgur.com/XsHZSXe.jpg",
+    banner: "img/slamma-s-super-sexy-and-sensually-seductive-selection/banner.jpg",
+    award: "img/slamma-s-super-sexy-and-sensually-seductive-selection/award.jpg",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Red Light Addict",
@@ -10466,8 +10466,8 @@ var lists = [{
     }]
 },{
     listName: "smartbomb's Weapons of Mass Destruction",
-    banner: "https://i.imgur.com/fX4YJbI.png",
-    award: "https://i.imgur.com/vgjbbdq.png",
+    banner: "img/smartbomb-s-weapons-of-mass-destruction/banner.png",
+    award: "img/smartbomb-s-weapons-of-mass-destruction/award.png",
     trophies: [{
         game: "Alekhine's Gun",
         name: "Go For The Throat",
@@ -10621,8 +10621,8 @@ var lists = [{
     }]
 },{
     listName: "staytrue's Speedy Selection",
-    banner: "https://i.imgur.com/AHBfpaa.jpeg",
-    award: "https://i.imgur.com/VaHlCv0.png",
+    banner: "img/staytrue-s-speedy-selection/banner.jpg",
+    award: "img/staytrue-s-speedy-selection/award.png",
     trophies: [{
         game: "Absolute Drift: Zen Edition",
         name: "Drift Line Master",
@@ -10776,8 +10776,8 @@ var lists = [{
     }]
 },{
     listName: "Sylar's Super List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_sylar.png",
-    award: "https://i.imgur.com/wwthqeC.png",
+    banner: "img/sylar-s-super-list/banner.png",
+    award: "img/sylar-s-super-list/award.png",
     trophies: [{
         game: "Assassin's Creed III Liberation",
         name: "Machete",
@@ -10956,8 +10956,8 @@ var lists = [{
     }]
 },{
     listName: "Tech's Turrets Syndrome",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_tech.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_tech64.png",
+    banner: "img/tech-s-turrets-syndrome/banner.png",
+    award: "img/tech-s-turrets-syndrome/award.png",
     trophies: [{
         game: "Alex Kidd in Miracle World",
         name: "Good Vibrations",
@@ -11111,8 +11111,8 @@ var lists = [{
     }]
 },{
     listName: "Terminator's ''Journey to Salvation''",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_terminator.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_terminator64.png",
+    banner: "img/terminator-s-journey-to-salvation/banner.png",
+    award: "img/terminator-s-journey-to-salvation/award.png",
     trophies: [{
         game: "BioShock",
         name: "Completed Welcome",
@@ -11296,8 +11296,8 @@ var lists = [{
     }]
 },{
     listName: "Terminator's Random Access Memories",
-    banner: "https://i.imgur.com/UcMJfP2.png",
-    award: "https://i.imgur.com/7cEsHr7.png",
+    banner: "img/terminator-s-random-access-memories/banner.png",
+    award: "img/terminator-s-random-access-memories/award.png",
     trophies: [{
         game: "Aegis of Earth: Protonovus Assault",
         name: "The First Step of Many...",
@@ -11451,8 +11451,8 @@ var lists = [{
     }]
 },{
     listName: "The Gamer's Favourites",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_gamer.png",
-    award: "https://i.imgur.com/zjxT3Dl.png",
+    banner: "img/the-gamer-s-favourites/banner.png",
+    award: "img/the-gamer-s-favourites/award.png",
     trophies: [{
         game: "Batman: Arkham City",
         name: "Gotham Base Jumper",
@@ -11646,8 +11646,8 @@ var lists = [{
     }]
 },{
     listName: "TheManUtdFan's Saints, Sinners and More",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_tmuf.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_tmuf64.png",
+    banner: "img/themanutdfan-s-saints-sinners-and-more/banner.png",
+    award: "img/themanutdfan-s-saints-sinners-and-more/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Hallowed be thy name",
@@ -11836,8 +11836,8 @@ var lists = [{
     }]
 },{
     listName: "themindisacity's Punderfully Puntastic Custom List",
-    banner: "https://i.imgur.com/Ei4D97q.png",
-    award: "https://i.imgur.com/OcV8YMY.png",
+    banner: "img/themindisacity-s-punderfully-puntastic-custom-list/banner.png",
+    award: "img/themindisacity-s-punderfully-puntastic-custom-list/award.png",
     trophies: [{
         game: "Adventure Time: Secret of the Nameless Kingdom",
         name: "Ambitreacherous",
@@ -12021,8 +12021,8 @@ var lists = [{
     }]
 },{
     listName: "Trik's Troll Toll",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_trik.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_trik64.png",
+    banner: "img/trik-s-troll-toll/banner.png",
+    award: "img/trik-s-troll-toll/award.png",
     trophies: [{
         game: "Assassin's Creed IV Black Flag",
         name: "Devil Of The Caribbean",
@@ -12211,8 +12211,8 @@ var lists = [{
     }]
 },{
     listName: "Tuff's Let's Get Moist Mixtape",
-    banner: "https://i.imgur.com/YTq7oz4.png",
-    award: "https://i.imgur.com/nZTOWMm.png",
+    banner: "img/tuff-s-let-s-get-moist-mixtape/banner.png",
+    award: "img/tuff-s-let-s-get-moist-mixtape/award.png",
     trophies: [{
         game: "AER: Memories of Old",
         name: "In the belly of the beast",
@@ -12401,8 +12401,8 @@ var lists = [{
     }]
 },{
     listName: "Tuff's Muff Licker List",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_tuffmuff.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_tuff64.png",
+    banner: "img/tuff-s-muff-licker-list/banner.png",
+    award: "img/tuff-s-muff-licker-list/award.png",
     trophies: [{
         game: "Battlefield: Bad Company",
         name: "Manic Lumberjack",
@@ -12591,8 +12591,8 @@ var lists = [{
     }]
 },{
     listName: "VazzVegas's Gambling and Looting Extravaganza",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_vazz.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_vazz64.png",
+    banner: "img/vazzvegas-s-gambling-and-looting-extravaganza/banner.png",
+    award: "img/vazzvegas-s-gambling-and-looting-extravaganza/award.png",
     trophies: [{
         game: "Back to the Future: The Game",
         name: "One Bad Apple",
@@ -12776,8 +12776,8 @@ var lists = [{
     }]
 },{
     listName: "Velvet's You Are What You Eat List",
-    banner: "https://i.imgur.com/lDahFij.png",
-    award: "https://i.imgur.com/sHbrV15.jpg",
+    banner: "img/velvet-s-you-are-what-you-eat-list/banner.png",
+    award: "img/velvet-s-you-are-what-you-eat-list/award.jpg",
     trophies: [{
         game: "Act It Out! A Game of Charades",
         name: "Truffle Shuffle",
@@ -12971,8 +12971,8 @@ var lists = [{
     }]
 },{
     listName: "Vy's Glow in the Dark Role Playing Mix",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_vy.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_vyrastas64.png",
+    banner: "img/vy-s-glow-in-the-dark-role-playing-mix/banner.png",
+    award: "img/vy-s-glow-in-the-dark-role-playing-mix/award.png",
     trophies: [{
         game: "Assassin's Creed II",
         name: "Undertaker",
@@ -13156,8 +13156,8 @@ var lists = [{
     }]
 },{
     listName: "Woody's Canaries",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_woody.png",
-    award: "https://img.playstationtrophies.org/images/news/canaries64.png",
+    banner: "img/woody-s-canaries/banner.png",
+    award: "img/woody-s-canaries/award.png",
     trophies: [{
         game: "2010 FIFA World Cup",
         name: "Lightning Quick Strike",
@@ -13311,8 +13311,8 @@ var lists = [{
     }]
 },{
     listName: "Xander45's Links to the Past",
-    banner: "https://img.playstationtrophies.org/images/news/cl_banner_xander.png",
-    award: "https://www.playstationtrophies.org/forum/images/awards/cl_xander64.png",
+    banner: "img/xander45-s-links-to-the-past/banner.png",
+    award: "img/xander45-s-links-to-the-past/award.png",
     trophies: [{
         game: "Asura's Wrath",
         name: "It Takes Two",
@@ -13491,8 +13491,8 @@ var lists = [{
     }]
 },{
     listName: "Xander45's Mystery Box of Gaming Genres",
-    banner: "https://i.imgur.com/v4A87l9.png",
-    award: "https://i.imgur.com/8374cNx.png",
+    banner: "img/xander45-s-mystery-box-of-gaming-genres/banner.png",
+    award: "img/xander45-s-mystery-box-of-gaming-genres/award.png",
     trophies: [{
         game: "A Plague Tale: Innocence",
         name: "The hard way",
@@ -13646,8 +13646,8 @@ var lists = [{
     }]
 },{
     listName: "Zet's Eclectic TrackList",
-    banner: "https://i.imgur.com/YERgznY.png",
-    award: "https://i.imgur.com/tWPX4gP.png",
+    banner: "img/zet-s-eclectic-tracklist/banner.png",
+    award: "img/zet-s-eclectic-tracklist/award.png",
     trophies: [{
         game: "3D Dot Game Heroes",
         name: "Around the World!",
