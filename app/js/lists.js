@@ -1054,6 +1054,16 @@ var lists = [{
         desc: "Find the best seat in the house",
         imag: "https://img.playstationtrophies.org/images/trophies/3818/43d.jpg"
     },{
+		game: "Titanfall 2",
+        name: "Certified Pilot",
+        desc: "Complete the Campaign on Regular",
+        imag: "https://img.playstationtrophies.org/images/trophies/4305/dc9.jpg"
+    },{
+		game: "Titanfall 2",
+        name: "Every Nook and Cranny",
+        desc: "Find All Collectables",
+        imag: "https://img.playstationtrophies.org/images/trophies/4305/a73.jpg"
+    },{
     	game: "Uncharted 4: A Thief's End",
         name: "Glamour Shot",
         desc: "Take a photo of Sully",
@@ -1829,7 +1839,7 @@ var lists = [{
         desc: "Complete 1970 Chinese on Normal.",
         imag: "https://img.playstationtrophies.org/images/2024/09/16/trophy/fd32a8a2dd188a04d9e4f8fb8f78652d-m.png"
     },{
-        game: "Tomb Raider",
+        game: "Tomb Raider I Remastered",
         name: "Do Uzi This One?",
         desc: "Get hidden Uzis in Egypt",
         imag: "https://img.playstationtrophies.org/images/2024/02/13/trophy/3284296fb538e3220cae2d214164a6bb-m.png"
